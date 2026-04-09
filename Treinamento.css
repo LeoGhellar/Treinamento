@@ -1,0 +1,83 @@
+#Título{
+   color: blue;
+   display: flex;
+   justify-content: center;
+
+}
+
+
+
+.poki{
+color: red;
+font-size: 20px;
+
+
+}
+.amarelo{
+
+   color: yellow;
+}
+
+.azul{
+
+   color: blue;
+}
+
+.vermelho{
+   color: red;
+}
+
+
+
+
+.quadrado{
+  background-color:blue;
+   height: 100px;
+   width: 100px;
+  
+}
+
+.quadrado:hover{
+background-color: red;
+height: 100px;
+width: 100px;
+}
+
+.a{
+
+color: blue;
+
+}
+
+.Leonardo{
+
+   color: blue;
+
+}
+
+.errado{
+
+color: red;
+
+
+}
+
+.br{
+
+
+   color: yellow;
+}
+
+.div1{
+font-size: 15px;
+color: lightblue;
+background-color: blueviolet; margin: 20px; height: 105px; width: 100px;;
+text-align: center;
+}
+
+.div1:hover{
+
+color: blue;
+background-color: red;
+
+}
